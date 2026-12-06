@@ -59,10 +59,10 @@ flutter test
 
 Registro basado en los merges disponibles en `origin/main`.
 
-| Fecha | Pull request | Merge | Resumen |
-| --- | --- | --- | --- |
+| Fecha      | Pull request                                                | Merge     | Resumen                                          |
+| ---------- | ----------------------------------------------------------- | --------- | ------------------------------------------------ |
 | 2026-12-06 | [#1](https://github.com/Pabololo/tradespot_frontend/pull/1) | `c204bbb` | Añadida la estructura modular inicial de `lib/`. |
-| 2026-12-06 | [#2](https://github.com/Pabololo/tradespot_frontend/pull/2) | `d6abc92` | Añadido el logo de TradeSpot. |
+| 2026-12-06 | [#2](https://github.com/Pabololo/tradespot_frontend/pull/2) | `d6abc92` | Añadido el logo de TradeSpot.                    |
 
 Para mantener esta bitácora, añade una fila por cada nuevo pull request que se
 fusione a `main`, con fecha, número, hash corto y resumen de los cambios.
